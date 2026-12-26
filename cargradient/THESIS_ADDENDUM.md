@@ -181,3 +181,28 @@ A disclosure only. Nothing was rerun and no file it names was changed.
   (15_reproduce.py) matched all 48 compared numbers and outcomes on that
   run, and the moderator reports that its held shadow run matched the
   official one (card hdb-cp2-article).
+
+## 8. Why uncertainty is counted by quarter: the sealed reason is wrong (26 December 2026)
+
+THESIS.md gives this reason for clustering by quarter: "the COE premium and
+the quota change only from quarter to quarter". The open question page gave
+the same one. Jacob's note, 26 December 2026, printed on that page:
+
+> The reason given here is wrong. LTA's quota changes in February, May,
+> August and November, inside a calendar quarter, and the premium changes at
+> every bidding exercise. Counting by quarter stands because the test averages
+> each quarter's premiums into one figure, which every sale in that quarter
+> shares. This was found after the test was run. No prediction, confidence,
+> test or result changed.
+
+- **Where the code does this.** `coe_quarterly()` in 10_load.py averages the
+  bidding exercises of a calendar quarter into one premium and one quota, and
+  every sale in that quarter is matched to those two figures. So the sales of
+  one quarter share one draw of each, which is the reason to cluster by
+  quarter.
+- **When it was found.** In December 2026, by the checker, after the real-data
+  runs in items 4 and 6.
+- **What did not change.** THESIS.md stays as sealed (its md5 is unchanged).
+  No script was edited and nothing was rerun.
+- **The answer's date.** The open question page gave December 2026. The answer
+  is now due by 31 January 2027, and the page says so in the same note.
