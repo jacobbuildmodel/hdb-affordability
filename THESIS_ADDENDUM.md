@@ -281,3 +281,66 @@ All retrieved 12 September 2026.
   https://stats.mom.gov.sg/SL/Pages/Gross-Monthly-Income-from-Employment-Concepts-and-Definitions.aspx
 - MOM, "Average (Mean) Monthly Earnings: Concepts and Definitions".
   https://stats.mom.gov.sg/SL/Pages/Average-Mean-Monthly-Earnings-Concepts-and-Definitions.aspx
+
+## 28 December 2026, entry 6: the code behind the correction of 20 November 2026, added after the data was opened
+
+**Added after the data was opened, and after the results were published.** The article
+was corrected on 20 November 2026, but the code for the corrected figures was not put
+here. This entry adds it. Nothing sealed changes: not `THESIS.md`, not a threshold,
+not a score. The verdicts are the author's rulings and are on the site's scorecard.
+
+**New files.**
+
+- `grant_schedule_2013.csv`: the grants a first-timer family buying a four-room resale
+  flat could get in 2013.
+- `09_correction_2013.py`: the grant tests from 2013, and method B on 2017 weights.
+- `out/correction_figures.csv`: every figure the correction added, its unrounded value,
+  and what the article prints. The tables behind it are `out/index_basket_sealed.csv`,
+  `out/basket_cell_choices.csv` and `out/correction_by_buyer.csv`.
+
+**Command.** `./run_all.sh` runs it with everything else. After steps 1 to 5,
+`python 09_correction_2013.py` runs it alone. It stops if a figure differs from the
+article.
+
+**Grants in 2013.** Section 6 sets T3 and T4 between the first and the last complete
+year, which are 2013 and 2025. The first version started them in 2019, because the
+older grant's income ceiling had not been found in a primary document. It is in HDB's
+press release of 6 February 2009, "Enhanced Additional CPF Housing Grant Will Help More
+Own A Home" (National Archives of Singapore, 68,219 bytes, MD5
+`3cca469e2d10069f2cd3fa590c542797`, not saved in `raw/`): a ceiling of 5,000 dollars a
+month, a maximum of 40,000 and eight income bands. The release of 27 August 2013 by MND
+and HDB, "More Help, Stronger Support, Better Homes", still shows those bands as
+current. The CPF Housing Grant was 30,000 dollars, with an income ceiling of 10,000.
+That amount is not in the 2009 release. It rests on the parliamentary answers of
+16 November 2012 and 13 July 2015, and on the joint release of 20 February 2017, which
+raised it "from $30,000 to $50,000". So the 20th-percentile buyer, on 3,051 dollars a
+month, gets 20,000 plus 30,000.
+
+**Method B.** Section 5 describes cells of town and floor-area band, median prices, and
+each cell's share of 2017 sales held fixed. `03_basket.py` used 2013 weights, split the
+cells by remaining lease as well, and averaged price ratios. The new script follows
+section 5: 80 cells, covering 99.0 per cent of 2017 sales. Section 5 fixes neither the
+edges of the bands nor a minimum number of sales. Both are taken from `03_basket.py`
+(85, 95 and 105 square metres; five sales in every year). Eight other choices, tried
+after the result, are in `out/basket_cell_choices.csv` and are not scored.
+
+**What it gives.**
+
+| Figure | First version, `RESULTS.md` | As corrected |
+|---|---|---|
+| Rise in price 2013 to 2025, method B | 37.9 per cent | 35.6 per cent |
+| Gap between methods A and B | 2.5 points | 4.8 points |
+| Share of the price rise that grants covered, 20th percentile | 17.0 per cent, from 2019 | 51.6 per cent, from 2013 |
+| Repayment share, 20th percentile | 37.8 to 47.1 per cent, from 2019 | 60.4 to 47.1 per cent, from 2013 |
+| 20th percentile's change against the 80th's | 8.8 points larger | 10.3 points smaller |
+
+**Two figures match only when rounded twice.** The article prints 37.8 per cent for the
+20th-percentile buyer's repayment share in 2019, and a rise of 0.6 points for the 80th
+percentile from 2019. Both come from the first version, where `05_affordability.py`
+stores the share at two decimals and `06_tests.py` rounds it again. Rounded once, from
+37.7490 and 0.5492, they are 37.7 and 0.5. No verdict depends on either.
+`out/correction_figures.csv` marks them "rounded twice" and nothing was adjusted to
+make them fit.
+
+**Left as they were.** `RESULTS.md`, scripts `00` to `07`, the charts,
+`grant_schedule.csv` and the draft `2026-09-12.md` are the first version.

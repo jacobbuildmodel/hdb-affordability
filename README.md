@@ -39,6 +39,7 @@ which is
 | 5 | `05_affordability.py` | indices, grants, `ltv_schedule.csv`, income | `out/affordability.csv` |
 | 6 | `06_tests.py` | all of the above | `RESULTS.md` |
 | 7 | `07_figures.py` | `out/*` | `figs/*.svg`, `out/figure_captions.txt` |
+| 9 | `09_correction_2013.py` | `out/*`, `grant_schedule_2013.csv`, `ltv_schedule.csv`, income | `out/correction_figures.csv` and three tables behind it; stops if a figure differs from the published article |
 | 8 | `08_manifest.py` | everything | `CHECKSUMS.md5`, audits `number_manifest.csv` |
 
 `run_all.sh` sets `-euo pipefail` and ends by running `python3 08_manifest.py
@@ -93,6 +94,20 @@ Neither fault changed a single reported figure.
 
 **Revision note, 21 September 2026.** Charts redrawn for phone screens (smallest
 text 11.4px at 390px width, previously 6.0px). Layout only; no figure changed.
+
+**Revision note, 28 December 2026.** The published article was corrected on
+20 November 2026: the grant tests run from 2013, and method B is built on 2017
+weights as `THESIS.md` describes it. The code for that was missing here until now.
+`09_correction_2013.py` adds it. After steps 1 to 5,
+
+    python 09_correction_2013.py
+
+prints every figure the correction added beside what the article prints, and writes
+them to `out/correction_figures.csv`. `RESULTS.md`, scripts `03` to `06` and the
+three charts are still the first version: grants from 2019, a basket on 2013 weights,
+and the verdicts that went with them. For the corrected verdicts see the
+[scorecard](https://jacobbuildmodel.github.io/scorecard/) and `THESIS_ADDENDUM.md`,
+entry 6.
 
 `08_manifest.py` also audits the article: every number in the prose must appear in
 `number_manifest.csv` against the script that produced it. It currently reports
@@ -187,6 +202,7 @@ result is therefore reported as a bound rather than a point. See
 | `THESIS_ADDENDUM.md` | Everything added after sealing, dated. |
 | `DATA_REQUEST.md` | What has to be fetched by hand and from where. |
 | `grant_schedule.csv` | The grant and ceiling schedule, with a `status` column per row. |
+| `grant_schedule_2013.csv` | The grants a first-timer family could get in 2013, with sources. Read by `09_correction_2013.py` only. |
 | `SOURCES.md` | Every source, marked primary or secondary, with retrieval dates. |
 | `number_manifest.csv` | Every figure in the prose, its source and its script. |
 | `RESULTS.md` | The pre-registered tests and how each came out. Written by `06_tests.py`. |

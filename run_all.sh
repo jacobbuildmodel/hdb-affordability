@@ -52,6 +52,10 @@ echo "== 07 figures"
 python3 07_figures.py
 
 echo
+echo "== 09 figures added by the correction of 20 November 2026"
+python3 09_correction_2013.py
+
+echo
 echo "== 08 number manifest and checksums, verified against the committed file"
 python3 08_manifest.py --check
 
