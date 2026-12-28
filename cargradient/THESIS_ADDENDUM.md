@@ -214,16 +214,16 @@ building with the same number on the same road.
 
 | Block | Position used | Distance from Raffles Place used | Distance of the block next door | Sales since April 2002 |
 |---|---|---|---|---|
-| 464 Upper Serangoon Road | postal code 534794 | 7.0 km | 11.1 km (block 465) | 45 |
+| 464 Upper Serangoon Road | postal code 534794 | 7.0 km | 11.0 km (block 465) | 45 |
 | 15 Beach Road | postal code 189677 (Beach Centre) | 1.4 km | 2.6 km (block 17) | 34 |
 
 - **How it happened.** 01_geocode.py accepts an address when its number and road
   match. Both matches passed that rule.
 - **When it was found.** On 28 December 2026, in a rebuild of the tests from
   THESIS.md, after the real-data runs in items 4 and 6.
-- **What it changes.** T1, T2, T3, the side checks of T1 and T2 except J, and the
-  section 7A figure were recomputed with each block placed at the block next door.
-  Every outcome is the same. J and T3's own side checks were not recomputed. T1 is -9.664e-04 (was -9.663e-04), T2 is 7.624e-05 (was 7.626e-05)
+- **What it changes.** T1, T2, T3, all their side checks and the section 7A
+  figure were recomputed with each block placed at the block next door. Every
+  outcome is the same. T1 is -9.664e-04 (was -9.663e-04), T2 is 7.624e-05 (was 7.626e-05)
   and T3's before-window estimate is 1.182e-03 (was 1.181e-03).
 - **What did not change.** THESIS.md, the scripts, the data files and RESULTS.md stay
   as they were. The scored results are those in RESULTS.md.
