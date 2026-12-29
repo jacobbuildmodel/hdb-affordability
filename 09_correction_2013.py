@@ -29,9 +29,10 @@ by remaining lease. This script adds what the correction changed:
 The loan, the repayment and the repayment share follow THESIS.md section 3, as
 05_affordability.py does, on the hedonic path (A) and again on method B's path (B).
 
-The script holds each figure as the article prints it and stops if the rounded
-result differs. It scores nothing: the verdicts are on the site's scorecard and are
-the author's rulings.
+The script holds each figure as the article prints it and stops if the rounded result
+differs. One figure, marked "scorecard", is printed in the scorecard's note of 28
+December 2026 and not in the article. It scores nothing: the verdicts are on the
+site's scorecard and are the author's rulings.
 
 The first version printed 37.8 per cent for the 20th-percentile buyer in 2019 and 0.6
 points for the 80th percentile's rise, because 05_affordability.py stores the share at
@@ -274,6 +275,8 @@ def main():
     add("p20 repayment share 2025 with the 2013 grant held, A, per cent",
         buyer_row("A", LAST, "p20", held=grant(FIRST, "p20"))["repayment_share_pct"],
         "47.1", 1)
+    add("p20 repayment share 2025 with no grant, A, per cent (scorecard)",
+        buyer_row("A", LAST, "p20", held=0.0)["repayment_share_pct"], "47.1", 1)
     add("p50 fall from 2013, A, points", -change("A", "p50"), "6.0", 1)
     add("p50 fall from 2013, B, points", -change("B", "p50"), "6.7", 1)
     add("p80 fall from 2013, A, points", -change("A", "p80"), "3.0", 1)
@@ -323,7 +326,7 @@ def main():
     if bad:
         fail("%d figure(s) do not match the article:\n  %s"
              % (len(bad), "\n  ".join(bad)))
-    print("all %d figures match the published article" % len(F))
+    print("all %d figures match the published article and scorecard" % len(F))
 
 
 if __name__ == "__main__":

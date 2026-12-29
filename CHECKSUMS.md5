@@ -44,14 +44,14 @@ c3c8416682303108906f50f02a7c2212  05_affordability.py
 109ab3a6e2e1df4780f3af1bc6812c21  06_tests.py
 df487da64ccfd8f7da3daaa6edd83a01  07_figures.py
 90229526be7153cdaa3dfb34002e4e7f  08_manifest.py
-2546bf84b015362a3ceb4828dda521eb  09_correction_2013.py
+ecffc3fb5cb472cc7c74a4c7e51b76d4  09_correction_2013.py
 fbfc4fd8f232e797ba3865b4e202abec  grant_schedule.csv
 8aa177361a32ebd2f1b985666042fa46  grant_schedule_2013.csv
 efa0fafd29d1f5832c9ad8d43ba58479  ehg_bands.csv
 daaaab8c36f7f315f926e8b1504b7513  ltv_schedule.csv
 15d60ff907feeabeff3684524d373df8  number_manifest.csv
 65916433ad3f776c007a472472fea10d  THESIS.md
-e987a57365437a8794a8b2b047be6018  THESIS_ADDENDUM.md
+3f05a890214e7fcc0d2460a1b9089f12  THESIS_ADDENDUM.md
 f57236eb3ec004acb60019541a9a8ca8  README.md
 23e4358db4c873639c0c5dbdf7e5f727  SOURCES.md
 b130c316853bec365bb519965c6f888d  HANDOVER.md
@@ -69,7 +69,7 @@ b52ce4ea6c254571364abcbdce9c7b33  2026-09-12.md
 096e6d9656e70f8eb9a3cf32db59f72a  out/basket_diagnostics.txt
 83feddcef3c4b7bfbc02aa4c8e73c687  out/clean_report.txt
 0ef2c069b753fbba3f4f73a1c47d35de  out/correction_by_buyer.csv
-70978307a5be1685d93745fef27ff4d9  out/correction_figures.csv
+8e95a7b6b067cebead7a2c72702230f6  out/correction_figures.csv
 1950d38706595f84f23fb4f5afd3886a  out/figure_captions.txt
 081810a15483f999cc625cf74b577731  out/grants_by_buyer.csv
 27905a16a8c4e295451f31886343093f  out/hedonic_diagnostics.txt

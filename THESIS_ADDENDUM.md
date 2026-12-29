@@ -296,7 +296,8 @@ not a score. The verdicts are the author's rulings and are on the site's scoreca
 - `09_correction_2013.py`: the grant tests from 2013, and method B on 2017 weights.
 - `out/correction_figures.csv`: every figure the correction added, its unrounded value,
   and what the article prints. The tables behind it are `out/index_basket_sealed.csv`,
-  `out/basket_cell_choices.csv` and `out/correction_by_buyer.csv`.
+  `out/basket_cell_choices.csv` and `out/correction_by_buyer.csv`. One more figure, marked
+  "scorecard", comes from the scorecard's note of 28 December 2026.
 
 **Command.** `./run_all.sh` runs it with everything else. After steps 1 to 5,
 `python 09_correction_2013.py` runs it alone. It stops if a figure differs from the
@@ -344,8 +345,15 @@ percentile from 2019. `05_affordability.py` stores the share at two decimals and
 the first version's figures.
 
 **Left as they were.** `RESULTS.md`, scripts `00` to `07`, the charts,
-`grant_schedule.csv` and the draft `2026-09-12.md` are the first version. Two entries in
-`grant_schedule.csv` are now known to be out of date: it gives the CPF Housing Grant as
-50,000 dollars from August 2015, but the amount was 30,000 until 20 February 2017, and it
-says the older grant's income ceiling was not obtained. No result changes: the only year
-measured that uses the first row is 2019, when the amount was 50,000.
+`grant_schedule.csv` and the draft `2026-09-12.md` are the first version. Four entries in
+`grant_schedule.csv` are now known to be out of date:
+
+- The CPF Housing Grant for a four-room or smaller flat is given as 50,000 dollars from
+  August 2015. It was 30,000 until 20 February 2017.
+- The same grant for a five-room or larger flat is given as 40,000 from August 2015. It
+  was also 30,000 until 20 February 2017.
+- The 12,000 income ceiling is dated from 1994. The ceiling was 10,000 in July 2015.
+- The older grant's income ceiling is given as not obtained. It is 5,000, as above.
+
+No result changes. Only the first of these rows feeds one, for 2019, when the amount was
+50,000.
