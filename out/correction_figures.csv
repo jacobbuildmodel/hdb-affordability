@@ -41,7 +41,9 @@ years of income 2013,5.4286,5.43,5.43,yes
 "p50 fall from 2013, B, points",6.7386,6.7,6.7,yes
 "p80 fall from 2013, A, points",3.0284,3.0,3.0,yes
 "p80 fall from 2013, B, points",3.3968,3.4,3.4,yes
+"p20 repayment share 2019, A, per cent",37.7490,37.7,37.7,yes
 "p50 rise from 2019, A, points",1.8215,1.8,1.8,yes
+"p80 rise from 2019, A, points",0.5492,0.5,0.5,yes
 "p20 change less p80 change from 2013, A, points smaller",10.2774,10.3,10.3,yes
 "p20 change less p80 change from 2013, B, points smaller",11.5261,11.5,11.5,yes
 "p20 change less p80 change from 2019, A, points larger",8.7663,8.8,8.8,yes
@@ -57,5 +59,3 @@ years of income 2013,5.4286,5.43,5.43,yes
 "p20 income rise 2013-2025, per cent",51.6880,51.7,51.7,yes
 "p20 loan rise 2013-2025, A, per cent",18.2555,18.3,18.3,yes
 "p20 loan rise 2013-2025, B, per cent",14.1922,14.2,14.2,yes
-"p20 repayment share 2019, A, per cent",37.7490,37.7,37.8,rounded twice
-"p80 rise from 2019, A, points",0.5492,0.5,0.6,rounded twice

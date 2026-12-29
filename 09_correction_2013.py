@@ -33,13 +33,13 @@ The script holds each figure as the article prints it and stops if the rounded
 result differs. It scores nothing: the verdicts are on the site's scorecard and are
 the author's rulings.
 
-Two figures the article kept from the first version, both measured from 2019, are
-listed apart as "rounded twice" and are not counted as matches. 05_affordability.py
-stores the repayment share at two decimals and 06_tests.py rounds it again, which
-gives the 37.8 and 0.6 the article prints. Rounded once they are 37.7 and 0.5.
+The first version printed 37.8 per cent for the 20th-percentile buyer in 2019 and 0.6
+points for the 80th percentile's rise, because 05_affordability.py stores the share at
+two decimals and 06_tests.py rounds it again. Rounded once they are 37.7 and 0.5, which
+the article now prints.
 
 Reads:  out/resale_clean.csv, out/index_hedonic.csv, out/index_hedonic_spline.csv
-        out/index_basket.csv, out/grants_by_buyer.csv, out/affordability.csv
+        out/index_basket.csv, out/grants_by_buyer.csv
         grant_schedule_2013.csv, ltv_schedule.csv
         raw/income_percentiles_excl_cpf.csv
 Writes: out/index_basket_sealed.csv      method B by year, with years of income
@@ -278,7 +278,9 @@ def main():
     add("p50 fall from 2013, B, points", -change("B", "p50"), "6.7", 1)
     add("p80 fall from 2013, A, points", -change("A", "p80"), "3.0", 1)
     add("p80 fall from 2013, B, points", -change("B", "p80"), "3.4", 1)
+    add("p20 repayment share 2019, A, per cent", share("A", LOW, "p20"), "37.7", 1)
     add("p50 rise from 2019, A, points", change("A", "p50", LOW), "1.8", 1)
+    add("p80 rise from 2019, A, points", change("A", "p80", LOW), "0.5", 1)
     add("p20 change less p80 change from 2013, A, points smaller",
         change("A", "p80") - change("A", "p20"), "10.3", 1)
     add("p20 change less p80 change from 2013, B, points smaller",
@@ -308,20 +310,6 @@ def main():
             bad.append("%s: %.6f gives %s, the article prints %s"
                        % (name, value, got, printed))
 
-    # ---- kept from the first version, where the share is rounded twice
-    stored = pd.read_csv(os.path.join(OUT, "affordability.csv")
-                         ).set_index(["year", "buyer"])["msr_pct"]
-    for name, value, twice, printed in (
-            ("p20 repayment share 2019, A, per cent", share("A", LOW, "p20"),
-             stored[(LOW, "p20")], "37.8"),
-            ("p80 rise from 2019, A, points", change("A", "p80", LOW),
-             stored[(LAST, "p80")] - stored[(LOW, "p80")], "0.6")):
-        if "%.1f" % twice != printed:
-            fail("%s: the first version's rounding gives %.1f, not %s"
-                 % (name, twice, printed))
-        lines.append([name, "%.4f" % value, "%.1f" % value, printed,
-                      "rounded twice"])
-
     with open(os.path.join(OUT, "correction_figures.csv"), "w", newline="",
               encoding="utf-8") as fh:
         w = csv.writer(fh, lineterminator="\n")
@@ -335,8 +323,7 @@ def main():
     if bad:
         fail("%d figure(s) do not match the article:\n  %s"
              % (len(bad), "\n  ".join(bad)))
-    print("all %d figures match the published article; 2 more, kept from the first "
-          "version, match only when rounded twice" % len(F))
+    print("all %d figures match the published article" % len(F))
 
 
 if __name__ == "__main__":

@@ -311,10 +311,12 @@ Own A Home" (National Archives of Singapore, 68,219 bytes, MD5
 month, a maximum of 40,000 and eight income bands. The release of 27 August 2013 by MND
 and HDB, "More Help, Stronger Support, Better Homes", still shows those bands as
 current. The CPF Housing Grant was 30,000 dollars, with an income ceiling of 10,000.
-That amount is not in the 2009 release. It rests on the parliamentary answers of
-16 November 2012 and 13 July 2015, and on the joint release of 20 February 2017, which
-raised it "from $30,000 to $50,000". So the 20th-percentile buyer, on 3,051 dollars a
-month, gets 20,000 plus 30,000.
+That amount is not in the 2009 release. The amount rests on the parliamentary answer of
+16 November 2012 and on the joint release of 20 February 2017, which raised it "from
+$30,000 to $50,000". The ceiling rests on the answer of 13 July 2015. So the
+20th-percentile buyer, on 3,051 dollars a month, gets 20,000 plus 30,000. The higher
+tier of 40,000 for a family living near their parents is left out, as the Proximity
+Housing Grant is in later years.
 
 **Method B.** Section 5 describes cells of town and floor-area band, median prices, and
 each cell's share of 2017 sales held fixed. `03_basket.py` used 2013 weights, split the
@@ -334,13 +336,16 @@ after the result, are in `out/basket_cell_choices.csv` and are not scored.
 | Repayment share, 20th percentile | 37.8 to 47.1 per cent, from 2019 | 60.4 to 47.1 per cent, from 2013 |
 | 20th percentile's change against the 80th's | 8.8 points larger | 10.3 points smaller |
 
-**Two figures match only when rounded twice.** The article prints 37.8 per cent for the
+**Two figures were rounded twice.** The first version printed 37.8 per cent for the
 20th-percentile buyer's repayment share in 2019, and a rise of 0.6 points for the 80th
-percentile from 2019. Both come from the first version, where `05_affordability.py`
-stores the share at two decimals and `06_tests.py` rounds it again. Rounded once, from
-37.7490 and 0.5492, they are 37.7 and 0.5. No verdict depends on either.
-`out/correction_figures.csv` marks them "rounded twice" and nothing was adjusted to
-make them fit.
+percentile from 2019. `05_affordability.py` stores the share at two decimals and
+`06_tests.py` rounds it again. Rounded once, from 37.7490 and 0.5492, they are 37.7 and
+0.5, and the article now prints those. No verdict depends on either. `RESULTS.md` keeps
+the first version's figures.
 
 **Left as they were.** `RESULTS.md`, scripts `00` to `07`, the charts,
-`grant_schedule.csv` and the draft `2026-09-12.md` are the first version.
+`grant_schedule.csv` and the draft `2026-09-12.md` are the first version. Two entries in
+`grant_schedule.csv` are now known to be out of date: it gives the CPF Housing Grant as
+50,000 dollars from August 2015, but the amount was 30,000 until 20 February 2017, and it
+says the older grant's income ceiling was not obtained. No result changes: the only year
+measured that uses the first row is 2019, when the amount was 50,000.
