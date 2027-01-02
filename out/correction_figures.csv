@@ -1,0 +1,62 @@
+figure,value,rounded,article_prints,match
+"price rise 2013-2025, hedonic (A), per cent",40.3852,40.4,40.4,yes
+"price rise 2013-2025, method B, per cent",35.5616,35.6,35.6,yes
+"price rise 2013-2025, uncorrected median, per cent",38.1579,38.2,38.2,yes
+"price rise 2013-2025, hedonic with lease spline, per cent",40.5690,40.6,40.6,yes
+"price rise 2013-2025, basket of the first version, per cent",37.8598,37.9,37.9,yes
+transactions in the hedonic regression,121765.0000,121765,121765,yes
+"A less B, points",4.8237,4.8,4.8,yes
+"A less uncorrected median, points",2.2273,2.2,2.2,yes
+"uncorrected median less B, points",2.5963,2.6,2.6,yes
+other cell choices tried,8.0000,8,8,yes
+other cell choices with a gap over 5 points,7.0000,7,7,yes
+"smallest gap over the nine choices, points",4.4532,4.5,4.5,yes
+"largest gap over the nine choices, points",5.9503,6.0,6.0,yes
+"median income rise 2013-2025, per cent",51.3000,51.3,51.3,yes
+years of income 2013,5.4286,5.43,5.43,yes
+"years of income 2019, A",4.0432,4.04,4.04,yes
+"years of income 2019, B",4.0467,4.05,4.05,yes
+"years of income 2025, A",5.0370,5.04,5.04,yes
+"years of income 2025, B",4.8639,4.86,4.86,yes
+"fall in years of income from 2013, A",0.3916,0.39,0.39,yes
+"fall in years of income from 2013, B",0.5647,0.56,0.56,yes
+"rise in years of income from 2017, A",0.7597,0.76,0.76,yes
+"rise in years of income from 2017, B",0.5385,0.54,0.54,yes
+"year of the lowest years of income, A",2019.0000,2019,2019,yes
+"year of the lowest years of income, B",2019.0000,2019,2019,yes
+"p20 grants 2013, dollars",50000.0000,50000,50000,yes
+"p20 grants 2019, dollars",105000.0000,105000,105000,yes
+"p20 grants 2025, dollars",145000.0000,145000,145000,yes
+"price rise 2013-2025, A, dollars",184156.7104,184157,184157,yes
+"grants cover of the price rise from 2013, A, per cent",51.5865,51.6,51.6,yes
+"grants cover of the price rise from 2013, B, per cent",58.5839,58.6,58.6,yes
+"grants cover of the price rise from 2019, A, per cent",16.9594,17,17,yes
+"grants cover of the price rise from 2019, B, per cent",18.7350,18.7,18.7,yes
+"p20 repayment share 2013, per cent",60.3703,60.4,60.4,yes
+"p80 repayment share 2013, per cent",13.7518,13.8,13.8,yes
+"p20 repayment share 2025, A, per cent",47.0645,47.1,47.1,yes
+"p20 repayment share 2025, B, per cent",45.4474,45.4,45.4,yes
+"p20 repayment share 2025 with the 2013 grant held, A, per cent",47.0645,47.1,47.1,yes
+"p20 repayment share 2025 with no grant, A, per cent (scorecard)",47.0645,47.1,47.1,yes
+"p50 fall from 2013, A, points",6.0320,6.0,6.0,yes
+"p50 fall from 2013, B, points",6.7386,6.7,6.7,yes
+"p80 fall from 2013, A, points",3.0284,3.0,3.0,yes
+"p80 fall from 2013, B, points",3.3968,3.4,3.4,yes
+"p20 repayment share 2019, A, per cent",37.7490,37.7,37.7,yes
+"p50 rise from 2019, A, points",1.8215,1.8,1.8,yes
+"p80 rise from 2019, A, points",0.5492,0.5,0.5,yes
+"p20 change less p80 change from 2013, A, points smaller",10.2774,10.3,10.3,yes
+"p20 change less p80 change from 2013, B, points smaller",11.5261,11.5,11.5,yes
+"p20 change less p80 change from 2019, A, points larger",8.7663,8.8,8.8,yes
+"p20 proportional fall from 2013, A, per cent",22.0403,22.0,22.0,yes
+"p50 proportional fall from 2013, A, per cent",22.6783,22.7,22.7,yes
+"p80 proportional fall from 2013, A, per cent",22.0216,22.0,22.0,yes
+"p20 proportional fall from 2013, B, per cent",24.7190,24.7,24.7,yes
+"p50 proportional fall from 2013, B, per cent",25.3351,25.3,25.3,yes
+"p80 proportional fall from 2013, B, per cent",24.7010,24.7,24.7,yes
+"p20 proportional rise from 2019, A, per cent",24.6775,24.7,24.7,yes
+"p50 proportional rise from 2019, A, per cent",9.7173,9.7,9.7,yes
+"p80 proportional rise from 2019, A, per cent",5.3982,5.4,5.4,yes
+"p20 income rise 2013-2025, per cent",51.6880,51.7,51.7,yes
+"p20 loan rise 2013-2025, A, per cent",18.2555,18.3,18.3,yes
+"p20 loan rise 2013-2025, B, per cent",14.1922,14.2,14.2,yes

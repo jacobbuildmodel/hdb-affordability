@@ -37,8 +37,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ARTICLE = "2026-09-12.md"
 SCRIPTS = ["00_validate_schedule.py", "01_clean.py", "02_hedonic.py", "03_basket.py",
            "04_grants.py", "05_affordability.py", "06_tests.py", "07_figures.py",
-           "08_manifest.py"]
-TABLES = ["grant_schedule.csv", "ehg_bands.csv", "ltv_schedule.csv",
+           "08_manifest.py", "09_correction_2013.py"]
+TABLES = ["grant_schedule.csv", "grant_schedule_2013.csv", "ehg_bands.csv", "ltv_schedule.csv",
           "number_manifest.csv"]
 DOCS = ["THESIS.md", "THESIS_ADDENDUM.md", "README.md", "SOURCES.md", "HANDOVER.md",
         "RESULTS.md", "DATA_REQUEST.md", "requirements.txt", "run_all.sh",
